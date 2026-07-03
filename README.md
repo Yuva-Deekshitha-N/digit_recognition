@@ -120,7 +120,3 @@ This helps visualize model accuracy for each digit class.
 * High accuracy (approximately 99%)
 * Good generalization on test data
 * Works with properly preprocessed custom images
-
-
-
-If you want, I can also create a shorter GitHub version or a resume-ready project description.
